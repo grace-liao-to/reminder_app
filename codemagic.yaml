@@ -8,6 +8,6 @@ workflows:
       - name: Get Flutter packages
         script: flutter pub get
       - name: Build iOS for iPad
-        script: flutter build ios --no- codesign
+        script: flutter build ios --no-codesign
     artifacts:
       - build/ios/iphoneos/Runner.app/
